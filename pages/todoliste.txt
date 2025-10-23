@@ -1,0 +1,33 @@
+
+index.php : *header vers pages/acceuil.php
+
+PAGES: -acceuil.php
+        -Avant_propos.php
+        -Perspectives économiques.php 
+        -Recettes.php
+        -Dépenses.php
+        -Déficit Budgétaires.php
+        -Extraits de dispositions fiscales.php et douanières.php
+        -Listes des tableaux.php
+        -Listes des figures.php
+        -donnes.sql
+
+ACCEUIL.PHP: _Navbar: -BDC => titre
+                        -Drowpdown: -Perspectives économiques 
+                                    -Recettes
+                                    -Dépenses
+                                    -Déficit Budgétaires
+                                    -Extraits de dispositions fiscales et douanières
+                                    -Listes des tableaux
+                                    -Listes des figures
+            _Image Background : BDC 
+
+
+DONNES.PHP: _Donnés des tableaux1,2,3,4,5,6,7
+
+LISTES_DES_TABLEAUX.PHP: _Botstrape avec chacun un compartiment de Tableau 1 à 7
+
+
+FONCTION.PHP: _Des fonctions Affiche_Tableau pour que quand on clique sur un tableau il affiche le tableau
+                qu'on a choisi
+                

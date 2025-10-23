@@ -1,0 +1,103 @@
+
+index.php : *header vers pages/acceuil.php
+
+PAGES: -acceuil.php
+        -Avant_propos.php
+        -Perspectives économiques.php 
+        -Recettes.php
+        -Dépenses.php
+        -Déficit Budgétaires.php
+        -Extraits de dispositions fiscales.php et douanières.php
+        -Listes des tableaux.php
+        -Listes des figures.php
+        -donnes.sql
+
+ACCEUIL.PHP: _Navbar: -BDC => titre
+                        -Drowpdown: -Perspectives économiques 
+                                    -Recettes
+                                    -Dépenses
+                                    -Déficit Budgétaires
+                                    -Extraits de dispositions fiscales et douanières
+                                    -Listes des tableaux
+                                    -Listes des figures
+            _Image Background : BDC 
+
+
+DONNES.PHP: _Donnés des tableaux1,2,3,4,5,6,7
+                        Tableau1 :indicateur
+                                  annee_2023 
+                                  annee_2024
+                                  annee_2025 
+   
+
+                        Tableau2 :secteur
+                                  sous_secteur
+                                  variation_2024
+                                  variation_2025
+
+
+                        Tableau3 :nature_impot
+                                  lfr_2024
+                                  lfr_2025
+
+
+                        Tableau4 :nature_droit_tax
+                                  lfr_2024
+                                  lf_2025
+
+
+                        Tableau5 :nature_recette
+                                  lfr_2024
+                                  lf_2025
+    
+
+
+                        Tableau6 :type_don
+                                  lf_2024 
+                                  lf_2025 
+    
+
+                        Tableau7 :rubrique
+                                  lfr_2024 
+                                  lf_2025 
+
+
+LISTES_DES_TABLEAUX.PHP: _Botstrape avec chacun un compartiment de Tableau 1 à 7
+
+
+FONCTION.PHP: _Des fonctions Affiche_Tableau pour que quand on clique sur un tableau il affiche le tableau
+                qu'on a choisi
+
+
+
+
+PAR_SOURCE.PHP: *_Navbar: Recettes #
+                                Home => lien vers Recettes.php
+                                Perspectives économiques => lien vers Perspectives économiques.php
+                                Déficit Budgétaires => lien vers Déficit Budgétaires.php
+                                Extraits de dispositions fiscales et douanières => lien vers Extraits de dispositions fiscales et douanières.php
+
+                *_A l'aide de Bootstrap: On va mettre (1.png et Figure2) = images
+                *_Un boutton retour vers Recettes.php
+
+
+
+
+RECETTES_FISC.PHP: *_Navbar: Recettes #
+                                Boutton: Retour dans Navbar qui revient dans Recettes.php
+                
+                *_Première_page: Text avec Bootstrap card et un bouton Tableau et figure statistique
+                                        qui va ensuite dans Tableau3.php là où il y a le tableau
+
+
+
+RECETTES_DOUANIÈRES.PHP:     *_Navbar: Recettes #
+                                Boutton: Retour dans Navbar qui revient dans Recettes.php
+
+                                *_Première_page: texte avec Bootstrap et un BOUTTON "Tableau et figure statistique"
+                                                        qui va ensuite dans Tableau4.php où il y a le Tableau et une figure
+
+
+
+
+
